@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T20:18:46Z",
+ "updated": "2026-11-29T21:20:01Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -49,7 +49,7 @@
     "title": "Part 3/3 · ONE TANK: THE PUMP",
     "link": "https://www.instagram.com/reel/DgT5HDbBmOZ/",
     "at": "2026-11-29T03:45:15Z",
-    "likes": 19,
+    "likes": 20,
     "comments": 0,
     "views": null
    },
@@ -103,7 +103,7 @@
     "title": "My sister vanished halfway through a word | ONE TANK: THE LAST RACE, Part 1",
     "link": "https://www.youtube.com/shorts/16EHxEAmzeU",
     "at": "2026-11-29T15:19:05Z",
-    "views": 46,
+    "views": 56,
     "likes": 0,
     "comments": 0
    }
@@ -111,33 +111,39 @@
  },
  "queue": [
   {
+   "id": "toll-town-p3",
+   "title": "Part 3/3 · ONE TANK: TOLL TOWN",
+   "due": "2026-11-30T01:07:51Z",
+   "youtube": false
+  },
+  {
    "id": "the-last-race-p2",
    "title": "Part 2/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-11-29T22:35:52Z",
+   "due": "2026-11-30T13:03:35Z",
    "youtube": false
   },
   {
    "id": "the-last-race-p3",
    "title": "Part 3/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-11-30T02:39:28Z",
+   "due": "2026-12-01T01:00:50Z",
    "youtube": false
   },
   {
    "id": "the-last-race-p4",
    "title": "Part 4/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-11-30T06:35:12Z",
+   "due": "2026-12-01T13:10:11Z",
    "youtube": true
   },
   {
    "id": "the-last-race-p5",
    "title": "Part 5/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-11-30T10:31:03Z",
+   "due": "2026-12-02T01:06:35Z",
    "youtube": true
   },
   {
    "id": "the-last-race-p6",
    "title": "Part 6/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-11-30T14:34:50Z",
+   "due": "2026-12-02T13:04:16Z",
    "youtube": true
   }
  ],
@@ -150,6 +156,13 @@
    "subscribers": 0,
    "yt_views": 0,
    "ig_likes": 134
+  },
+  {
+   "t": "2026-11-29T21:20:01Z",
+   "followers": 5,
+   "subscribers": 0,
+   "yt_views": 0,
+   "ig_likes": 135
   }
  ]
 }
