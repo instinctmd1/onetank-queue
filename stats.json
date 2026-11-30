@@ -1,13 +1,22 @@
 {
- "updated": "2026-11-30T12:32:34Z",
+ "updated": "2026-11-30T13:34:58Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 5,
-  "posts_count": 7,
+  "posts_count": 8,
   "views_available": false,
   "posts": [
+   {
+    "id": "18111973346196341",
+    "title": "Part 1/3 · ONE TANK: THE LOAN",
+    "link": "https://www.instagram.com/reel/DgXfqulBWD4/",
+    "at": "2026-11-30T13:19:19Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18079357676754526",
     "title": "Part 3/3 · ONE TANK: TOLL TOWN",
@@ -87,8 +96,17 @@
   "handle": "@onetankstory",
   "subscribers": 0,
   "total_views": 91,
-  "videos_count": 3,
+  "videos_count": 4,
   "videos": [
+   {
+    "id": "_60vzNP2EL8",
+    "title": "In this world, you get one tank of fuel for life | ONE TANK: THE LOAN, Part 1",
+    "link": "https://www.youtube.com/shorts/_60vzNP2EL8",
+    "at": "2026-11-30T13:19:57Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "s0CmM7iuFtc",
     "title": "The start light went green a day early | ONE TANK: THE LAST RACE, Part 3",
@@ -112,20 +130,13 @@
     "title": "My sister vanished halfway through a word | ONE TANK: THE LAST RACE, Part 1",
     "link": "https://www.youtube.com/shorts/16EHxEAmzeU",
     "at": "2026-11-29T15:19:05Z",
-    "views": 60,
+    "views": 63,
     "likes": 0,
     "comments": 0
    }
   ]
  },
- "queue": [
-  {
-   "id": "borrowed-kilometre-p1",
-   "title": "Part 1/3 · ONE TANK: THE LOAN",
-   "due": "2026-11-30T13:03:35Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -243,6 +254,13 @@
   },
   {
    "t": "2026-11-30T12:32:34Z",
+   "followers": 5,
+   "subscribers": 0,
+   "yt_views": 91,
+   "ig_likes": 138
+  },
+  {
+   "t": "2026-11-30T13:34:58Z",
    "followers": 5,
    "subscribers": 0,
    "yt_views": 91,
