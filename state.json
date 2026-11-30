@@ -9,35 +9,17 @@
   "at": "2026-11-30T20:43:45Z"
  },
  "yt": {
-  "pending": {
-   "borrowed-kilometre-p2": {
-    "yt": {
-     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
-     "description": "You just took forty kilometres from an old woman, and seconds later she forgot your face. An animated stick figure story about one tank of fuel for life.\n\nPart 2 of 3 in ONE TANK: THE LOAN. Part 3 is next on this channel. Subscribe so you do not miss it.\nNew here? Start with Part 1 on this channel.\n\nDoes Rio lend Nia twenty, or tow her home? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "theloan",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/ae7f523608b1450f.mp4",
-    "at": "2026-11-30T20:43:45Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "borrowed-kilometre-p2": "2026-11-30T20:44:45Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
     "at": "2026-11-30T13:19:29Z"
+   },
+   "borrowed-kilometre-p2": {
+    "id": "lufxirVOSmQ",
+    "at": "2026-11-30T20:44:45Z"
    }
   }
  }
