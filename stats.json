@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T13:34:58Z",
+ "updated": "2026-11-30T14:36:19Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 1/3 · ONE TANK: THE LOAN",
     "link": "https://www.instagram.com/reel/DgXfqulBWD4/",
     "at": "2026-11-30T13:19:19Z",
-    "likes": 0,
+    "likes": 14,
     "comments": 0,
     "views": null
    },
@@ -103,7 +103,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE LOAN, Part 1",
     "link": "https://www.youtube.com/shorts/_60vzNP2EL8",
     "at": "2026-11-30T13:19:57Z",
-    "views": 2,
+    "views": 0,
     "likes": 0,
     "comments": 0
    },
@@ -265,6 +265,13 @@
    "subscribers": 0,
    "yt_views": 91,
    "ig_likes": 138
+  },
+  {
+   "t": "2026-11-30T14:36:19Z",
+   "followers": 5,
+   "subscribers": 0,
+   "yt_views": 91,
+   "ig_likes": 152
   }
  ]
 }
