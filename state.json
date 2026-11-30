@@ -31,7 +31,9 @@
    }
   },
   "fails": {},
-  "sending": {},
+  "sending": {
+   "borrowed-kilometre-p2": "2026-11-30T20:44:45Z"
+  },
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
