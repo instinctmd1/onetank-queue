@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T07:24:37Z",
+ "updated": "2026-11-30T08:26:04Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -86,7 +86,7 @@
   "title": "ONE TANK",
   "handle": "@onetankstory",
   "subscribers": 0,
-  "total_views": 0,
+  "total_views": 91,
   "videos_count": 3,
   "videos": [
    {
@@ -120,33 +120,9 @@
  },
  "queue": [
   {
-   "id": "the-last-race-p2",
-   "title": "Part 2/6 · ONE TANK: THE LAST RACE",
+   "id": "borrowed-kilometre-p1",
+   "title": "Part 1/3 · ONE TANK: THE LOAN",
    "due": "2026-11-30T13:03:35Z",
-   "youtube": false
-  },
-  {
-   "id": "the-last-race-p3",
-   "title": "Part 3/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-12-01T01:00:50Z",
-   "youtube": false
-  },
-  {
-   "id": "the-last-race-p4",
-   "title": "Part 4/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-12-01T13:10:11Z",
-   "youtube": true
-  },
-  {
-   "id": "the-last-race-p5",
-   "title": "Part 5/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-12-02T01:06:35Z",
-   "youtube": true
-  },
-  {
-   "id": "the-last-race-p6",
-   "title": "Part 6/6 · ONE TANK: THE LAST RACE",
-   "due": "2026-12-02T13:04:16Z",
    "youtube": true
   }
  ],
@@ -235,6 +211,13 @@
    "followers": 5,
    "subscribers": 0,
    "yt_views": 0,
+   "ig_likes": 138
+  },
+  {
+   "t": "2026-11-30T08:26:04Z",
+   "followers": 5,
+   "subscribers": 0,
+   "yt_views": 91,
    "ig_likes": 138
   }
  ]
