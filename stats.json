@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T18:24:09Z",
+ "updated": "2026-12-01T19:25:34Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -22,7 +22,7 @@
     "title": "Part 2/3 · ONE TANK: THE NIGHT RACE",
     "link": "https://www.instagram.com/reel/DgZndVnzhZD/",
     "at": "2026-12-01T09:05:52Z",
-    "likes": 8,
+    "likes": 9,
     "comments": 0,
     "views": null
    },
@@ -157,7 +157,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 36,
+    "views": 45,
     "likes": 1,
     "comments": 0
    },
@@ -184,7 +184,7 @@
     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
     "link": "https://www.youtube.com/shorts/lufxirVOSmQ",
     "at": "2026-11-30T20:45:06Z",
-    "views": 17,
+    "views": 18,
     "likes": 1,
     "comments": 0
    },
@@ -558,6 +558,13 @@
    "subscribers": 1,
    "yt_views": 189,
    "ig_likes": 254
+  },
+  {
+   "t": "2026-12-01T19:25:34Z",
+   "followers": 7,
+   "subscribers": 1,
+   "yt_views": 189,
+   "ig_likes": 255
   }
  ]
 }
