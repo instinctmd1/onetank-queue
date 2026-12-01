@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-01T00:52:19Z",
+ "updated": "2026-12-01T01:54:37Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 6,
-  "posts_count": 9,
+  "posts_count": 10,
   "views_available": false,
   "posts": [
+   {
+    "id": "18156500482612499",
+    "title": "Part 3/3 · ONE TANK: THE LOAN",
+    "link": "https://www.instagram.com/reel/DgYw1YhBOIB/",
+    "at": "2026-12-01T01:08:32Z",
+    "likes": 1,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18111122788975167",
     "title": "Part 2/3 · ONE TANK: THE LOAN",
@@ -105,8 +114,17 @@
   "handle": "@onetankstory",
   "subscribers": 0,
   "total_views": 107,
-  "videos_count": 5,
+  "videos_count": 6,
   "videos": [
+   {
+    "id": "EJLhcxOIy0o",
+    "title": "In this world, Rio burned forty kilometres to keep his | ONE TANK: THE LOAN, Part 3",
+    "link": "https://www.youtube.com/shorts/EJLhcxOIy0o",
+    "at": "2026-12-01T01:09:05Z",
+    "views": 2,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "lufxirVOSmQ",
     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
@@ -154,14 +172,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "borrowed-kilometre-p3",
-   "title": "Part 3/3 · ONE TANK: THE LOAN",
-   "due": "2026-12-01T01:00:50Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -367,6 +378,13 @@
    "subscribers": 0,
    "yt_views": 107,
    "ig_likes": 200
+  },
+  {
+   "t": "2026-12-01T01:54:37Z",
+   "followers": 6,
+   "subscribers": 0,
+   "yt_views": 107,
+   "ig_likes": 201
   }
  ]
 }
