@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T23:51:07Z",
+ "updated": "2026-12-01T00:52:19Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -112,8 +112,8 @@
     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
     "link": "https://www.youtube.com/shorts/lufxirVOSmQ",
     "at": "2026-11-30T20:45:06Z",
-    "views": 1,
-    "likes": 1,
+    "views": 6,
+    "likes": 0,
     "comments": 0
    },
    {
@@ -154,7 +154,14 @@
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "borrowed-kilometre-p3",
+   "title": "Part 3/3 · ONE TANK: THE LOAN",
+   "due": "2026-12-01T01:00:50Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -349,6 +356,13 @@
   },
   {
    "t": "2026-11-30T23:51:07Z",
+   "followers": 6,
+   "subscribers": 0,
+   "yt_views": 107,
+   "ig_likes": 200
+  },
+  {
+   "t": "2026-12-01T00:52:19Z",
    "followers": 6,
    "subscribers": 0,
    "yt_views": 107,
