@@ -9,31 +9,9 @@
   "at": "2026-12-01T17:21:30Z"
  },
  "yt": {
-  "pending": {
-   "night-race-p3": {
-    "yt": {
-     "title": "Nobody has ever won the Night Race. Tonight, two people | ONE TANK: THE NIGHT RACE, Part 3",
-     "description": "You have five kilometres of fuel left for life, and the finish line sits one metre out of reach.\n\nThe final part of ONE TANK: THE NIGHT RACE. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nWould you push a stranger's car over the line first, or wait for them to push yours? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "thenightrace",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/7795fe3948474e5f.mp4",
-    "at": "2026-12-01T17:21:30Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "night-race-p3": "2026-12-01T17:22:53Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
@@ -54,6 +32,10 @@
    "night-race-p2": {
     "id": "FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:01Z"
+   },
+   "night-race-p3": {
+    "id": "B1GYsYJWdpA",
+    "at": "2026-12-01T17:22:53Z"
    }
   }
  }
