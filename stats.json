@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T10:07:25Z",
+ "updated": "2026-12-01T11:08:35Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · ONE TANK: THE NIGHT RACE",
     "link": "https://www.instagram.com/reel/DgZndVnzhZD/",
     "at": "2026-12-01T09:05:52Z",
-    "likes": 1,
+    "likes": 3,
     "comments": 0,
     "views": null
    },
@@ -31,7 +31,7 @@
     "title": "Part 3/3 · ONE TANK: THE LOAN",
     "link": "https://www.instagram.com/reel/DgYw1YhBOIB/",
     "at": "2026-12-01T01:08:32Z",
-    "likes": 8,
+    "likes": 9,
     "comments": 0,
     "views": null
    },
@@ -139,7 +139,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 0,
+    "views": 19,
     "likes": 0,
     "comments": 0
    },
@@ -157,7 +157,7 @@
     "title": "In this world, Rio burned forty kilometres to keep his | ONE TANK: THE LOAN, Part 3",
     "link": "https://www.youtube.com/shorts/EJLhcxOIy0o",
     "at": "2026-12-01T01:09:05Z",
-    "views": 21,
+    "views": 20,
     "likes": 1,
     "comments": 0
    },
@@ -175,7 +175,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE LOAN, Part 1",
     "link": "https://www.youtube.com/shorts/_60vzNP2EL8",
     "at": "2026-11-30T13:19:57Z",
-    "views": 10,
+    "views": 11,
     "likes": 1,
     "comments": 0
    },
@@ -477,6 +477,13 @@
    "subscribers": 1,
    "yt_views": 131,
    "ig_likes": 236
+  },
+  {
+   "t": "2026-12-01T11:08:35Z",
+   "followers": 7,
+   "subscribers": 1,
+   "yt_views": 131,
+   "ig_likes": 239
   }
  ]
 }
