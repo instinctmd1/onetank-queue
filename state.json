@@ -9,31 +9,9 @@
   "at": "2026-12-01T05:13:38Z"
  },
  "yt": {
-  "pending": {
-   "night-race-p1": {
-    "yt": {
-     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE NIGHT RACE, Part 1",
-     "description": "You have six kilometres of fuel left for life, and the girl you must race has three.\n\nPart 1 of 3 in ONE TANK: THE NIGHT RACE. Part 2 is next on this channel. Subscribe so you do not miss it.\n\nRace for her fuel, or trust Sol and stop short? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "thenightrace",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/5060fc175dda433f.mp4",
-    "at": "2026-12-01T05:13:38Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "night-race-p1": "2026-12-01T05:15:09Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
@@ -46,6 +24,10 @@
    "borrowed-kilometre-p3": {
     "id": "EJLhcxOIy0o",
     "at": "2026-12-01T01:08:40Z"
+   },
+   "night-race-p1": {
+    "id": "G58TzcSJ8Uo",
+    "at": "2026-12-01T05:15:09Z"
    }
   }
  }
