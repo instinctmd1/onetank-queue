@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-01T20:27:02Z",
+ "updated": "2026-12-01T21:30:11Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 7,
-  "posts_count": 13,
+  "posts_count": 14,
   "views_available": false,
   "posts": [
+   {
+    "id": "17926449429221969",
+    "title": "Part 1/3 · ONE TANK: TWO ROADS",
+    "link": "https://www.instagram.com/reel/Dga6zdCoXAM/",
+    "at": "2026-12-01T21:14:41Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18027598151714442",
     "title": "Part 3/3 · ONE TANK: THE NIGHT RACE",
@@ -22,7 +31,7 @@
     "title": "Part 2/3 · ONE TANK: THE NIGHT RACE",
     "link": "https://www.instagram.com/reel/DgZndVnzhZD/",
     "at": "2026-12-01T09:05:52Z",
-    "likes": 9,
+    "likes": 10,
     "comments": 0,
     "views": null
    },
@@ -141,8 +150,17 @@
   "handle": "@onetankstory",
   "subscribers": 1,
   "total_views": 189,
-  "videos_count": 9,
+  "videos_count": 10,
   "videos": [
+   {
+    "id": "2R5zdKqugVw",
+    "title": "In this world, you get one tank of fuel for life | ONE TANK: TWO ROADS, Part 1",
+    "link": "https://www.youtube.com/shorts/2R5zdKqugVw",
+    "at": "2026-12-01T21:15:25Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "B1GYsYJWdpA",
     "title": "Nobody has ever won the Night Race. Tonight, two people | ONE TANK: THE NIGHT RACE, Part 3",
@@ -157,7 +175,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 43,
+    "views": 46,
     "likes": 1,
     "comments": 0
    },
@@ -228,15 +246,15 @@
  },
  "queue": [
   {
-   "id": "two-roads-p1",
-   "title": "Part 1/3 · ONE TANK: TWO ROADS",
-   "due": "2026-12-01T21:04:29Z",
-   "youtube": true
-  },
-  {
    "id": "two-roads-p2",
    "title": "Part 2/3 · ONE TANK: TWO ROADS",
    "due": "2026-12-02T01:06:35Z",
+   "youtube": true
+  },
+  {
+   "id": "two-roads-p3",
+   "title": "Part 3/3 · ONE TANK: TWO ROADS",
+   "due": "2026-12-02T05:02:50Z",
    "youtube": true
   }
  ],
@@ -578,6 +596,13 @@
    "subscribers": 1,
    "yt_views": 189,
    "ig_likes": 255
+  },
+  {
+   "t": "2026-12-01T21:30:11Z",
+   "followers": 7,
+   "subscribers": 1,
+   "yt_views": 189,
+   "ig_likes": 256
   }
  ]
 }
