@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T06:01:13Z",
+ "updated": "2026-12-01T07:02:29Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 1/3 · ONE TANK: THE NIGHT RACE",
     "link": "https://www.instagram.com/reel/DgZNCTWRYo6/",
     "at": "2026-12-01T05:15:00Z",
-    "likes": 2,
+    "likes": 26,
     "comments": 0,
     "views": null
    },
@@ -22,7 +22,7 @@
     "title": "Part 3/3 · ONE TANK: THE LOAN",
     "link": "https://www.instagram.com/reel/DgYw1YhBOIB/",
     "at": "2026-12-01T01:08:32Z",
-    "likes": 3,
+    "likes": 6,
     "comments": 0,
     "views": null
    },
@@ -121,7 +121,7 @@
  "youtube": {
   "title": "ONE TANK",
   "handle": "@onetankstory",
-  "subscribers": 0,
+  "subscribers": 1,
   "total_views": 131,
   "videos_count": 7,
   "videos": [
@@ -130,8 +130,8 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE NIGHT RACE, Part 1",
     "link": "https://www.youtube.com/shorts/G58TzcSJ8Uo",
     "at": "2026-12-01T05:15:39Z",
-    "views": 4,
-    "likes": 0,
+    "views": 8,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -139,8 +139,8 @@
     "title": "In this world, Rio burned forty kilometres to keep his | ONE TANK: THE LOAN, Part 3",
     "link": "https://www.youtube.com/shorts/EJLhcxOIy0o",
     "at": "2026-12-01T01:09:05Z",
-    "views": 18,
-    "likes": 0,
+    "views": 20,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -148,8 +148,8 @@
     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
     "link": "https://www.youtube.com/shorts/lufxirVOSmQ",
     "at": "2026-11-30T20:45:06Z",
-    "views": 11,
-    "likes": 0,
+    "views": 12,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -158,7 +158,7 @@
     "link": "https://www.youtube.com/shorts/_60vzNP2EL8",
     "at": "2026-11-30T13:19:57Z",
     "views": 10,
-    "likes": 0,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -166,8 +166,8 @@
     "title": "The start light went green a day early | ONE TANK: THE LAST RACE, Part 3",
     "link": "https://www.youtube.com/shorts/s0CmM7iuFtc",
     "at": "2026-11-29T17:56:01Z",
-    "views": 3,
-    "likes": 0,
+    "views": 4,
+    "likes": 1,
     "comments": 0
    },
    {
@@ -176,7 +176,7 @@
     "link": "https://www.youtube.com/shorts/Tkiyz2aJnME",
     "at": "2026-11-29T16:36:01Z",
     "views": 53,
-    "likes": 1,
+    "likes": 2,
     "comments": 0
    },
    {
@@ -185,12 +185,19 @@
     "link": "https://www.youtube.com/shorts/16EHxEAmzeU",
     "at": "2026-11-29T15:19:05Z",
     "views": 69,
-    "likes": 0,
+    "likes": 1,
     "comments": 0
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "night-race-p2",
+   "title": "Part 2/3 · ONE TANK: THE NIGHT RACE",
+   "due": "2026-12-01T09:01:36Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -431,6 +438,13 @@
    "subscribers": 0,
    "yt_views": 131,
    "ig_likes": 205
+  },
+  {
+   "t": "2026-12-01T07:02:29Z",
+   "followers": 6,
+   "subscribers": 1,
+   "yt_views": 131,
+   "ig_likes": 232
   }
  ]
 }
