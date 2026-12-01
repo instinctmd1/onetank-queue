@@ -9,31 +9,9 @@
   "at": "2026-12-01T01:07:42Z"
  },
  "yt": {
-  "pending": {
-   "borrowed-kilometre-p3": {
-    "yt": {
-     "title": "In this world, Rio burned forty kilometres to keep his | ONE TANK: THE LOAN, Part 3",
-     "description": "You have forty-six kilometres left for life, and your little sister has half of one, twenty kilometres from home.\n\nThe final part of ONE TANK: THE LOAN. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nWould you lend, knowing you'd forget the person you saved? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "theloan",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/473c65992e3241c1.mp4",
-    "at": "2026-12-01T01:07:42Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "borrowed-kilometre-p3": "2026-12-01T01:08:40Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
@@ -42,6 +20,10 @@
    "borrowed-kilometre-p2": {
     "id": "lufxirVOSmQ",
     "at": "2026-11-30T20:44:45Z"
+   },
+   "borrowed-kilometre-p3": {
+    "id": "EJLhcxOIy0o",
+    "at": "2026-12-01T01:08:40Z"
    }
   }
  }
