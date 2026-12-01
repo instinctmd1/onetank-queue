@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01T21:30:11Z",
+ "updated": "2026-12-01T22:31:31Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 1/3 · ONE TANK: TWO ROADS",
     "link": "https://www.instagram.com/reel/Dga6zdCoXAM/",
     "at": "2026-12-01T21:14:41Z",
-    "likes": 0,
+    "likes": 6,
     "comments": 0,
     "views": null
    },
@@ -175,7 +175,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 46,
+    "views": 48,
     "likes": 1,
     "comments": 0
    },
@@ -184,7 +184,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE NIGHT RACE, Part 1",
     "link": "https://www.youtube.com/shorts/G58TzcSJ8Uo",
     "at": "2026-12-01T05:15:39Z",
-    "views": 13,
+    "views": 16,
     "likes": 1,
     "comments": 0
    },
@@ -193,7 +193,7 @@
     "title": "In this world, Rio burned forty kilometres to keep his | ONE TANK: THE LOAN, Part 3",
     "link": "https://www.youtube.com/shorts/EJLhcxOIy0o",
     "at": "2026-12-01T01:09:05Z",
-    "views": 22,
+    "views": 25,
     "likes": 1,
     "comments": 0
    },
@@ -202,7 +202,7 @@
     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
     "link": "https://www.youtube.com/shorts/lufxirVOSmQ",
     "at": "2026-11-30T20:45:06Z",
-    "views": 19,
+    "views": 21,
     "likes": 1,
     "comments": 0
    },
@@ -603,6 +603,13 @@
    "subscribers": 1,
    "yt_views": 189,
    "ig_likes": 256
+  },
+  {
+   "t": "2026-12-01T22:31:31Z",
+   "followers": 7,
+   "subscribers": 1,
+   "yt_views": 189,
+   "ig_likes": 262
   }
  ]
 }
