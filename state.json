@@ -31,7 +31,9 @@
    }
   },
   "fails": {},
-  "sending": {},
+  "sending": {
+   "night-race-p1": "2026-12-01T05:15:09Z"
+  },
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
