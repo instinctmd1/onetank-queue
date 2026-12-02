@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T13:49:25Z",
+ "updated": "2026-12-02T14:50:45Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -175,7 +175,7 @@
     "title": "In this world, you get one tank of fuel. Rio found more | ONE TANK: TWO ROADS, Part 3",
     "link": "https://www.youtube.com/shorts/Gaca4rA6B8c",
     "at": "2026-12-02T05:13:42Z",
-    "views": 4,
+    "views": 5,
     "likes": 0,
     "comments": 0
    },
@@ -211,7 +211,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 51,
+    "views": 52,
     "likes": 1,
     "comments": 0
    },
@@ -734,6 +734,13 @@
   },
   {
    "t": "2026-12-02T13:49:25Z",
+   "followers": 7,
+   "subscribers": 2,
+   "yt_views": 261,
+   "ig_likes": 299
+  },
+  {
+   "t": "2026-12-02T14:50:45Z",
    "followers": 7,
    "subscribers": 2,
    "yt_views": 261,
