@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-02T00:34:04Z",
+ "updated": "2026-12-02T01:36:52Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 7,
-  "posts_count": 14,
+  "posts_count": 15,
   "views_available": false,
   "posts": [
+   {
+    "id": "18114593573217616",
+    "title": "Part 2/3 · ONE TANK: TWO ROADS",
+    "link": "https://www.instagram.com/reel/DgbXF3yByKm/",
+    "at": "2026-12-02T01:21:16Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17926449429221969",
     "title": "Part 1/3 · ONE TANK: TWO ROADS",
     "link": "https://www.instagram.com/reel/Dga6zdCoXAM/",
     "at": "2026-12-01T21:14:41Z",
-    "likes": 34,
+    "likes": 36,
     "comments": 1,
     "views": null
    },
@@ -150,8 +159,17 @@
   "handle": "@onetankstory",
   "subscribers": 1,
   "total_views": 189,
-  "videos_count": 10,
+  "videos_count": 11,
   "videos": [
+   {
+    "id": "3eMP15xxWSE",
+    "title": "In this world, one tank of fuel lasts your whole life | ONE TANK: TWO ROADS, Part 2",
+    "link": "https://www.youtube.com/shorts/3eMP15xxWSE",
+    "at": "2026-12-02T01:21:56Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "2R5zdKqugVw",
     "title": "In this world, you get one tank of fuel for life | ONE TANK: TWO ROADS, Part 1",
@@ -184,7 +202,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE NIGHT RACE, Part 1",
     "link": "https://www.youtube.com/shorts/G58TzcSJ8Uo",
     "at": "2026-12-01T05:15:39Z",
-    "views": 16,
+    "views": 17,
     "likes": 1,
     "comments": 0
    },
@@ -245,12 +263,6 @@
   ]
  },
  "queue": [
-  {
-   "id": "two-roads-p2",
-   "title": "Part 2/3 · ONE TANK: TWO ROADS",
-   "due": "2026-12-02T01:06:35Z",
-   "youtube": true
-  },
   {
    "id": "two-roads-p3",
    "title": "Part 3/3 · ONE TANK: TWO ROADS",
@@ -624,6 +636,13 @@
    "subscribers": 1,
    "yt_views": 189,
    "ig_likes": 291
+  },
+  {
+   "t": "2026-12-02T01:36:52Z",
+   "followers": 7,
+   "subscribers": 1,
+   "yt_views": 189,
+   "ig_likes": 293
   }
  ]
 }
