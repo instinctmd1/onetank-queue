@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T14:50:45Z",
+ "updated": "2026-12-02T15:53:10Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -193,7 +193,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: TWO ROADS, Part 1",
     "link": "https://www.youtube.com/shorts/2R5zdKqugVw",
     "at": "2026-12-01T21:15:25Z",
-    "views": 75,
+    "views": 87,
     "likes": 4,
     "comments": 0
    },
@@ -202,7 +202,7 @@
     "title": "Nobody has ever won the Night Race. Tonight, two people | ONE TANK: THE NIGHT RACE, Part 3",
     "link": "https://www.youtube.com/shorts/B1GYsYJWdpA",
     "at": "2026-12-01T17:23:33Z",
-    "views": 13,
+    "views": 45,
     "likes": 1,
     "comments": 0
    },
@@ -741,6 +741,13 @@
   },
   {
    "t": "2026-12-02T14:50:45Z",
+   "followers": 7,
+   "subscribers": 2,
+   "yt_views": 261,
+   "ig_likes": 299
+  },
+  {
+   "t": "2026-12-02T15:53:10Z",
    "followers": 7,
    "subscribers": 2,
    "yt_views": 261,
