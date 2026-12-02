@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02T01:36:52Z",
+ "updated": "2026-12-02T02:38:03Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · ONE TANK: TWO ROADS",
     "link": "https://www.instagram.com/reel/DgbXF3yByKm/",
     "at": "2026-12-02T01:21:16Z",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views": null
    },
@@ -158,7 +158,7 @@
   "title": "ONE TANK",
   "handle": "@onetankstory",
   "subscribers": 1,
-  "total_views": 189,
+  "total_views": 261,
   "videos_count": 11,
   "videos": [
    {
@@ -220,7 +220,7 @@
     "title": "Rio took forty kilometres from a stranger. Then she | ONE TANK: THE LOAN, Part 2",
     "link": "https://www.youtube.com/shorts/lufxirVOSmQ",
     "at": "2026-11-30T20:45:06Z",
-    "views": 21,
+    "views": 22,
     "likes": 1,
     "comments": 0
    },
@@ -643,6 +643,13 @@
    "subscribers": 1,
    "yt_views": 189,
    "ig_likes": 293
+  },
+  {
+   "t": "2026-12-02T02:38:03Z",
+   "followers": 7,
+   "subscribers": 1,
+   "yt_views": 261,
+   "ig_likes": 294
   }
  ]
 }
