@@ -1,15 +1,36 @@
 {
  "fails": {},
  "done": {
-  "two-roads-p2": "18114593573217616"
+  "two-roads-p2": "18114593573217616",
+  "two-roads-p3": "18135597394681908"
  },
  "last": {
-  "id": "two-roads-p2",
-  "media_id": "18114593573217616",
-  "at": "2026-12-02T01:19:55Z"
+  "id": "two-roads-p3",
+  "media_id": "18135597394681908",
+  "at": "2026-12-02T05:11:20Z"
  },
  "yt": {
-  "pending": {},
+  "pending": {
+   "two-roads-p3": {
+    "yt": {
+     "title": "In this world, you get one tank of fuel. Rio found more | ONE TANK: TWO ROADS, Part 3",
+     "description": "You have 1.5 km of fuel left for life, and you just found a hidden well with 41 more in it. The final part of an animated stick figure story about one tank and two roads.\n\nThe final part of ONE TANK: TWO ROADS. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nTell the whole town, or keep it secret? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "tworoads",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/a6f87f92d61a4ed4.mp4",
+    "at": "2026-12-02T05:11:20Z"
+   }
+  },
   "fails": {},
   "sending": {},
   "done": {
