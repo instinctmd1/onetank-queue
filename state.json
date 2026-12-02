@@ -9,31 +9,9 @@
   "at": "2026-12-02T01:19:55Z"
  },
  "yt": {
-  "pending": {
-   "two-roads-p2": {
-    "yt": {
-     "title": "In this world, one tank of fuel lasts your whole life | ONE TANK: TWO ROADS, Part 2",
-     "description": "You have 1.9 kilometres of fuel left for the rest of your life, and the tracks you followed just left the road. An animated stick figure story about one tank of fuel and a road with no way back.\n\nPart 2 of 3 in ONE TANK: TWO ROADS. Part 3 is next on this channel. Subscribe so you do not miss it.\nNew here? Start with Part 1 on this channel.\n\nDrive in, or leave the car and walk? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "tworoads",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/9849ec23ad754ec0.mp4",
-    "at": "2026-12-02T01:19:55Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "two-roads-p2": "2026-12-02T01:21:25Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
@@ -62,6 +40,10 @@
    "two-roads-p1": {
     "id": "2R5zdKqugVw",
     "at": "2026-12-01T21:14:43Z"
+   },
+   "two-roads-p2": {
+    "id": "3eMP15xxWSE",
+    "at": "2026-12-02T01:21:25Z"
    }
   }
  }
