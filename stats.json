@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T10:18:25Z",
+ "updated": "2026-12-03T11:19:46Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -184,7 +184,7 @@
     "title": "In this world, one tank of fuel lasts your whole life | ONE TANK: TWO ROADS, Part 2",
     "link": "https://www.youtube.com/shorts/3eMP15xxWSE",
     "at": "2026-12-02T01:21:56Z",
-    "views": 1,
+    "views": 2,
     "likes": 0,
     "comments": 0
    },
@@ -202,7 +202,7 @@
     "title": "Nobody has ever won the Night Race. Tonight, two people | ONE TANK: THE NIGHT RACE, Part 3",
     "link": "https://www.youtube.com/shorts/B1GYsYJWdpA",
     "at": "2026-12-01T17:23:33Z",
-    "views": 49,
+    "views": 50,
     "likes": 2,
     "comments": 0
    },
@@ -211,7 +211,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 54,
+    "views": 55,
     "likes": 1,
     "comments": 0
    },
@@ -874,6 +874,13 @@
   },
   {
    "t": "2026-12-03T10:18:25Z",
+   "followers": 7,
+   "subscribers": 2,
+   "yt_views": 304,
+   "ig_likes": 301
+  },
+  {
+   "t": "2026-12-03T11:19:46Z",
    "followers": 7,
    "subscribers": 2,
    "yt_views": 304,
