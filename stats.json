@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T13:14:30Z",
+ "updated": "2026-12-03T14:15:51Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -176,9 +176,18 @@
   "title": "ONE TANK",
   "handle": "@onetankstory",
   "subscribers": 2,
-  "total_views": 304,
-  "videos_count": 12,
+  "total_views": 417,
+  "videos_count": 13,
   "videos": [
+   {
+    "id": "-zNYiGenvZA",
+    "title": "In this world, you get one tank of fuel for life | ONE TANK: THE PARKED CITY, Part 1",
+    "link": "https://www.youtube.com/shorts/-zNYiGenvZA",
+    "at": "2026-12-03T13:15:01Z",
+    "views": 41,
+    "likes": 1,
+    "comments": 0
+   },
    {
     "id": "Gaca4rA6B8c",
     "title": "In this world, you get one tank of fuel. Rio found more | ONE TANK: TWO ROADS, Part 3",
@@ -289,7 +298,14 @@
    }
   ]
  },
- "queue": [],
+ "queue": [
+  {
+   "id": "parked-city-p2",
+   "title": "Part 2/3 · ONE TANK: THE PARKED CITY",
+   "due": "2026-12-03T17:00:30Z",
+   "youtube": true
+  }
+ ],
  "paused": null,
  "errors": [],
  "history": [
@@ -907,6 +923,13 @@
    "followers": 7,
    "subscribers": 2,
    "yt_views": 304,
+   "ig_likes": 301
+  },
+  {
+   "t": "2026-12-03T14:15:51Z",
+   "followers": 7,
+   "subscribers": 2,
+   "yt_views": 417,
    "ig_likes": 301
   }
  ]
