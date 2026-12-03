@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-03T20:25:40Z",
+ "updated": "2026-12-03T21:28:05Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 8,
-  "posts_count": 18,
+  "posts_count": 19,
   "views_available": false,
   "posts": [
+   {
+    "id": "18142209742764285",
+    "title": "Part 3/3 · ONE TANK: THE PARKED CITY",
+    "link": "https://www.instagram.com/reel/DggENM6BTR_/",
+    "at": "2026-12-03T21:12:32Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18207951190377570",
     "title": "Part 2/3 · ONE TANK: THE PARKED CITY",
@@ -185,15 +194,24 @@
   "title": "ONE TANK",
   "handle": "@onetankstory",
   "subscribers": 2,
-  "total_views": 417,
-  "videos_count": 14,
+  "total_views": 424,
+  "videos_count": 15,
   "videos": [
+   {
+    "id": "gDHvxBMbUiE",
+    "title": "Rio is pouring his last fuel into a tank that sounds | ONE TANK: THE PARKED CITY, Part 3",
+    "link": "https://www.youtube.com/shorts/gDHvxBMbUiE",
+    "at": "2026-12-03T21:13:17Z",
+    "views": 0,
+    "likes": 0,
+    "comments": 0
+   },
    {
     "id": "1Z1PlhlLQYE",
     "title": "In this city, the one who moves pays for all | ONE TANK: THE PARKED CITY, Part 2",
     "link": "https://www.youtube.com/shorts/1Z1PlhlLQYE",
     "at": "2026-12-03T17:07:00Z",
-    "views": 14,
+    "views": 15,
     "likes": 0,
     "comments": 0
    },
@@ -202,7 +220,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE PARKED CITY, Part 1",
     "link": "https://www.youtube.com/shorts/-zNYiGenvZA",
     "at": "2026-12-03T13:15:01Z",
-    "views": 65,
+    "views": 76,
     "likes": 2,
     "comments": 0
    },
@@ -247,7 +265,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 55,
+    "views": 54,
     "likes": 1,
     "comments": 0
    },
@@ -316,14 +334,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "parked-city-p3",
-   "title": "Part 3/3 · ONE TANK: THE PARKED CITY",
-   "due": "2026-12-03T21:06:24Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [],
  "history": [
@@ -990,6 +1001,13 @@
    "followers": 8,
    "subscribers": 2,
    "yt_views": 417,
+   "ig_likes": 303
+  },
+  {
+   "t": "2026-12-03T21:28:05Z",
+   "followers": 8,
+   "subscribers": 2,
+   "yt_views": 424,
    "ig_likes": 303
   }
  ]
