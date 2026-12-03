@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03T18:23:08Z",
+ "updated": "2026-12-03T19:24:26Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · ONE TANK: THE PARKED CITY",
     "link": "https://www.instagram.com/reel/DgfoAYsz4ee/",
     "at": "2026-12-03T17:06:14Z",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views": null
    },
@@ -977,6 +977,13 @@
    "subscribers": 2,
    "yt_views": 417,
    "ig_likes": 302
+  },
+  {
+   "t": "2026-12-03T19:24:26Z",
+   "followers": 8,
+   "subscribers": 2,
+   "yt_views": 417,
+   "ig_likes": 303
   }
  ]
 }
