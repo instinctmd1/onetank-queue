@@ -10,31 +10,9 @@
   "at": "2026-12-03T21:11:40Z"
  },
  "yt": {
-  "pending": {
-   "parked-city-p3": {
-    "yt": {
-     "title": "Rio is pouring his last fuel into a tank that sounds | ONE TANK: THE PARKED CITY, Part 3",
-     "description": "You have three kilometres of fuel left for life, and you just found out a whole city's full tanks are painted on.\n\nThe final part of ONE TANK: THE PARKED CITY. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nSpend your own fuel on strangers, or keep it? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "theparkedcity",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/66c5852be9734d92.mp4",
-    "at": "2026-12-03T21:11:40Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "parked-city-p3": "2026-12-03T21:12:42Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
@@ -79,6 +57,10 @@
    "parked-city-p2": {
     "id": "1Z1PlhlLQYE",
     "at": "2026-12-03T17:06:23Z"
+   },
+   "parked-city-p3": {
+    "id": "gDHvxBMbUiE",
+    "at": "2026-12-03T21:12:42Z"
    }
   }
  }
