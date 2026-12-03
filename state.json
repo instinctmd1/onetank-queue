@@ -32,7 +32,9 @@
    }
   },
   "fails": {},
-  "sending": {},
+  "sending": {
+   "parked-city-p3": "2026-12-03T21:12:42Z"
+  },
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
