@@ -9,31 +9,9 @@
   "at": "2026-12-04T02:30:00Z"
  },
  "yt": {
-  "pending": {
-   "one-tank-memory-market-p1": {
-    "yt": {
-     "title": "In this world, everyone gets one tank of fuel for life | ONE TANK: MEMORY MARKET, Part 1",
-     "description": "You have 61 kilometres of fuel for the rest of your life, and a stranger will pay 20 for one tiny memory. An animated stick figure story about a night market that buys memories.\n\nPart 1 of 3 in ONE TANK: MEMORY MARKET. Part 2 is next on this channel. Subscribe so you do not miss it.\n\nDoes Rio search for the trader, or drive on, and why? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "memorymarket",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/1533c269553349b0.mp4",
-    "at": "2026-12-04T02:30:00Z"
-   }
-  },
+  "pending": {},
   "fails": {},
-  "sending": {
-   "one-tank-memory-market-p1": "2026-12-04T02:31:01Z"
-  },
+  "sending": {},
   "done": {
    "borrowed-kilometre-p1": {
     "id": "_60vzNP2EL8",
@@ -82,6 +60,10 @@
    "parked-city-p3": {
     "id": "gDHvxBMbUiE",
     "at": "2026-12-03T21:12:42Z"
+   },
+   "one-tank-memory-market-p1": {
+    "id": "03zQTKBsp3w",
+    "at": "2026-12-04T02:31:01Z"
    }
   }
  }
