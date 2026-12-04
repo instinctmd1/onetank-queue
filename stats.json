@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T14:40:36Z",
+ "updated": "2026-12-04T15:41:57Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -31,7 +31,7 @@
     "title": "Part 2/3 · ONE TANK: THE PARKED CITY",
     "link": "https://www.instagram.com/reel/DgfoAYsz4ee/",
     "at": "2026-12-03T17:06:14Z",
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "views": null
    },
@@ -220,7 +220,7 @@
     "title": "Rio is pouring his last fuel into a tank that sounds | ONE TANK: THE PARKED CITY, Part 3",
     "link": "https://www.youtube.com/shorts/gDHvxBMbUiE",
     "at": "2026-12-03T21:13:17Z",
-    "views": 174,
+    "views": 176,
     "likes": 2,
     "comments": 0
    },
@@ -238,7 +238,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE PARKED CITY, Part 1",
     "link": "https://www.youtube.com/shorts/-zNYiGenvZA",
     "at": "2026-12-03T13:15:01Z",
-    "views": 84,
+    "views": 79,
     "likes": 2,
     "comments": 0
    },
@@ -1132,6 +1132,13 @@
    "subscribers": 4,
    "yt_views": 523,
    "ig_likes": 364
+  },
+  {
+   "t": "2026-12-04T15:41:57Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 523,
+   "ig_likes": 365
   }
  ]
 }
