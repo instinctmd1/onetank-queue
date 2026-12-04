@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T21:45:14Z",
+ "updated": "2026-12-04T22:46:28Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -211,7 +211,7 @@
     "title": "In this world, everyone gets one tank of fuel for life | ONE TANK: MEMORY MARKET, Part 1",
     "link": "https://www.youtube.com/shorts/03zQTKBsp3w",
     "at": "2026-12-04T02:31:32Z",
-    "views": 1042,
+    "views": 1045,
     "likes": 21,
     "comments": 2
    },
@@ -220,7 +220,7 @@
     "title": "Rio is pouring his last fuel into a tank that sounds | ONE TANK: THE PARKED CITY, Part 3",
     "link": "https://www.youtube.com/shorts/gDHvxBMbUiE",
     "at": "2026-12-03T21:13:17Z",
-    "views": 180,
+    "views": 184,
     "likes": 2,
     "comments": 0
    },
@@ -1177,6 +1177,13 @@
   },
   {
    "t": "2026-12-04T21:45:14Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1747,
+   "ig_likes": 365
+  },
+  {
+   "t": "2026-12-04T22:46:28Z",
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1747,
