@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T02:31:05Z",
+ "updated": "2026-12-04T03:32:12Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 1/3 · ONE TANK: MEMORY MARKET",
     "link": "https://www.instagram.com/reel/Dggoo4mhPME/",
     "at": "2026-12-04T02:30:51Z",
-    "likes": 0,
+    "likes": 1,
     "comments": 0,
     "views": null
    },
@@ -31,7 +31,7 @@
     "title": "Part 2/3 · ONE TANK: THE PARKED CITY",
     "link": "https://www.instagram.com/reel/DgfoAYsz4ee/",
     "at": "2026-12-03T17:06:14Z",
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "views": null
    },
@@ -202,10 +202,19 @@
  "youtube": {
   "title": "ONE TANK",
   "handle": "@onetankstory",
-  "subscribers": 2,
+  "subscribers": 3,
   "total_views": 424,
-  "videos_count": 15,
+  "videos_count": 16,
   "videos": [
+   {
+    "id": "03zQTKBsp3w",
+    "title": "In this world, everyone gets one tank of fuel for life | ONE TANK: MEMORY MARKET, Part 1",
+    "link": "https://www.youtube.com/shorts/03zQTKBsp3w",
+    "at": "2026-12-04T02:31:32Z",
+    "views": 130,
+    "likes": 2,
+    "comments": 0
+   },
    {
     "id": "gDHvxBMbUiE",
     "title": "Rio is pouring his last fuel into a tank that sounds | ONE TANK: THE PARKED CITY, Part 3",
@@ -220,7 +229,7 @@
     "title": "In this city, the one who moves pays for all | ONE TANK: THE PARKED CITY, Part 2",
     "link": "https://www.youtube.com/shorts/1Z1PlhlLQYE",
     "at": "2026-12-03T17:07:00Z",
-    "views": 19,
+    "views": 21,
     "likes": 0,
     "comments": 0
    },
@@ -1039,6 +1048,13 @@
    "subscribers": 2,
    "yt_views": 424,
    "ig_likes": 310
+  },
+  {
+   "t": "2026-12-04T03:32:12Z",
+   "followers": 8,
+   "subscribers": 3,
+   "yt_views": 424,
+   "ig_likes": 312
   }
  ]
 }
