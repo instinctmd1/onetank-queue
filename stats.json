@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T12:37:55Z",
+ "updated": "2026-12-04T13:39:24Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -22,7 +22,7 @@
     "title": "Part 3/3 · ONE TANK: THE PARKED CITY",
     "link": "https://www.instagram.com/reel/DggENM6BTR_/",
     "at": "2026-12-03T21:12:32Z",
-    "likes": 2,
+    "likes": 3,
     "comments": 0,
     "views": null
    },
@@ -211,7 +211,7 @@
     "title": "In this world, everyone gets one tank of fuel for life | ONE TANK: MEMORY MARKET, Part 1",
     "link": "https://www.youtube.com/shorts/03zQTKBsp3w",
     "at": "2026-12-04T02:31:32Z",
-    "views": 1036,
+    "views": 1028,
     "likes": 21,
     "comments": 1
    },
@@ -1118,6 +1118,13 @@
    "subscribers": 4,
    "yt_views": 523,
    "ig_likes": 363
+  },
+  {
+   "t": "2026-12-04T13:39:24Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 523,
+   "ig_likes": 364
   }
  ]
 }
