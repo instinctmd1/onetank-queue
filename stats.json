@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04T10:35:21Z",
+ "updated": "2026-12-04T11:36:34Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -202,7 +202,7 @@
  "youtube": {
   "title": "ONE TANK",
   "handle": "@onetankstory",
-  "subscribers": 3,
+  "subscribers": 4,
   "total_views": 523,
   "videos_count": 16,
   "videos": [
@@ -1102,6 +1102,13 @@
    "t": "2026-12-04T10:35:21Z",
    "followers": 8,
    "subscribers": 3,
+   "yt_views": 523,
+   "ig_likes": 361
+  },
+  {
+   "t": "2026-12-04T11:36:34Z",
+   "followers": 8,
+   "subscribers": 4,
    "yt_views": 523,
    "ig_likes": 361
   }
