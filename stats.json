@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T18:52:59Z",
+ "updated": "2026-12-05T19:54:07Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · ONE TANK: MEMORY MARKET",
     "link": "https://www.instagram.com/reel/Dgkxg92hTCL/",
     "at": "2026-12-05T17:05:41Z",
-    "likes": 3,
+    "likes": 6,
     "comments": 0,
     "views": null
    },
@@ -85,7 +85,7 @@
     "title": "Part 3/3 · ONE TANK: THE NIGHT RACE",
     "link": "https://www.instagram.com/reel/DgagR2wN6ie/",
     "at": "2026-12-01T17:22:43Z",
-    "likes": 4,
+    "likes": 5,
     "comments": 0,
     "views": null
    },
@@ -238,7 +238,7 @@
     "title": "Rio is pouring his last fuel into a tank that sounds | ONE TANK: THE PARKED CITY, Part 3",
     "link": "https://www.youtube.com/shorts/gDHvxBMbUiE",
     "at": "2026-12-03T21:13:17Z",
-    "views": 209,
+    "views": 208,
     "likes": 3,
     "comments": 0
    },
@@ -256,7 +256,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE PARKED CITY, Part 1",
     "link": "https://www.youtube.com/shorts/-zNYiGenvZA",
     "at": "2026-12-03T13:15:01Z",
-    "views": 84,
+    "views": 85,
     "likes": 2,
     "comments": 0
    },
@@ -301,7 +301,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 57,
+    "views": 59,
     "likes": 1,
     "comments": 0
    },
@@ -1346,6 +1346,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 367
+  },
+  {
+   "t": "2026-12-05T19:54:07Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 371
   }
  ]
 }
