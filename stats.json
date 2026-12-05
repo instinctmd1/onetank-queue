@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T14:56:11Z",
+ "updated": "2026-12-05T15:57:20Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -229,7 +229,7 @@
     "title": "In this city, the one who moves pays for all | ONE TANK: THE PARKED CITY, Part 2",
     "link": "https://www.youtube.com/shorts/1Z1PlhlLQYE",
     "at": "2026-12-03T17:07:00Z",
-    "views": 40,
+    "views": 42,
     "likes": 2,
     "comments": 0
    },
@@ -283,7 +283,7 @@
     "title": "Rio has ten seconds to race a girl with three | ONE TANK: THE NIGHT RACE, Part 2",
     "link": "https://www.youtube.com/shorts/FUxgJWR3Tc8",
     "at": "2026-12-01T09:06:33Z",
-    "views": 56,
+    "views": 57,
     "likes": 1,
     "comments": 0
    },
@@ -1303,6 +1303,13 @@
   },
   {
    "t": "2026-12-05T14:56:11Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1770,
+   "ig_likes": 365
+  },
+  {
+   "t": "2026-12-05T15:57:20Z",
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1770,
