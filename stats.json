@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T09:50:25Z",
+ "updated": "2026-12-05T10:51:31Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -203,7 +203,7 @@
   "title": "ONE TANK",
   "handle": "@onetankstory",
   "subscribers": 4,
-  "total_views": 1747,
+  "total_views": 1770,
   "videos_count": 16,
   "videos": [
    {
@@ -211,8 +211,8 @@
     "title": "In this world, everyone gets one tank of fuel for life | ONE TANK: MEMORY MARKET, Part 1",
     "link": "https://www.youtube.com/shorts/03zQTKBsp3w",
     "at": "2026-12-04T02:31:32Z",
-    "views": 1054,
-    "likes": 21,
+    "views": 1056,
+    "likes": 20,
     "comments": 2
    },
    {
@@ -230,7 +230,7 @@
     "link": "https://www.youtube.com/shorts/1Z1PlhlLQYE",
     "at": "2026-12-03T17:07:00Z",
     "views": 39,
-    "likes": 1,
+    "likes": 2,
     "comments": 0
    },
    {
@@ -1264,6 +1264,13 @@
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1747,
+   "ig_likes": 365
+  },
+  {
+   "t": "2026-12-05T10:51:31Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1770,
    "ig_likes": 365
   }
  ]
