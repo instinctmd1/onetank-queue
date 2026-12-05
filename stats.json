@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T11:52:43Z",
+ "updated": "2026-12-05T12:53:57Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -212,7 +212,7 @@
     "link": "https://www.youtube.com/shorts/03zQTKBsp3w",
     "at": "2026-12-04T02:31:32Z",
     "views": 1056,
-    "likes": 21,
+    "likes": 20,
     "comments": 2
    },
    {
@@ -229,7 +229,7 @@
     "title": "In this city, the one who moves pays for all | ONE TANK: THE PARKED CITY, Part 2",
     "link": "https://www.youtube.com/shorts/1Z1PlhlLQYE",
     "at": "2026-12-03T17:07:00Z",
-    "views": 39,
+    "views": 40,
     "likes": 2,
     "comments": 0
    },
@@ -238,7 +238,7 @@
     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE PARKED CITY, Part 1",
     "link": "https://www.youtube.com/shorts/-zNYiGenvZA",
     "at": "2026-12-03T13:15:01Z",
-    "views": 84,
+    "views": 83,
     "likes": 2,
     "comments": 0
    },
@@ -1275,6 +1275,13 @@
   },
   {
    "t": "2026-12-05T11:52:43Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1770,
+   "ig_likes": 365
+  },
+  {
+   "t": "2026-12-05T12:53:57Z",
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1770,
