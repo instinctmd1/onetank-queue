@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T21:56:14Z",
+ "updated": "2026-12-05T22:50:09Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · ONE TANK: MEMORY MARKET",
     "link": "https://www.instagram.com/reel/Dgkxg92hTCL/",
     "at": "2026-12-05T17:05:41Z",
-    "likes": 8,
+    "likes": 10,
     "comments": 0,
     "views": null
    },
@@ -1367,6 +1367,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 373
+  },
+  {
+   "t": "2026-12-05T22:50:09Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 375
   }
  ]
 }
