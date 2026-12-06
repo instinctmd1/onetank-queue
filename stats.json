@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T03:52:20Z",
+ "updated": "2026-12-06T04:53:33Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -13,7 +13,7 @@
     "title": "Part 2/3 · ONE TANK: MEMORY MARKET",
     "link": "https://www.instagram.com/reel/Dgkxg92hTCL/",
     "at": "2026-12-05T17:05:41Z",
-    "likes": 11,
+    "likes": 12,
     "comments": 0,
     "views": null
    },
@@ -220,7 +220,7 @@
     "title": "In this town, you can sell a memory for kilometres | ONE TANK: MEMORY MARKET, Part 2",
     "link": "https://www.youtube.com/shorts/YcYz8_i8EM4",
     "at": "2026-12-05T17:06:17Z",
-    "views": 30,
+    "views": 32,
     "likes": 0,
     "comments": 0
    },
@@ -1409,6 +1409,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 376
+  },
+  {
+   "t": "2026-12-06T04:53:33Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 377
   }
  ]
 }
