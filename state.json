@@ -1,10 +1,12 @@
 {
  "fails": {},
- "done": {},
+ "done": {
+  "gauge-went-up-p1": "18151669951605241"
+ },
  "last": {
-  "id": "one-tank-memory-market-p3",
-  "media_id": "18122350661331254",
-  "at": "2026-12-06T09:13:11Z"
+  "id": "gauge-went-up-p1",
+  "media_id": "18151669951605241",
+  "at": "2026-12-06T17:13:49Z"
  },
  "yt": {
   "pending": {
@@ -26,6 +28,25 @@
     },
     "file": "v/aa9d82f2bb2c43cd.mp4",
     "at": "2026-12-06T09:13:11Z"
+   },
+   "gauge-went-up-p1": {
+    "yt": {
+     "title": "In this world, you get one tank of fuel for life | ONE TANK: PLUS ONE, Part 1",
+     "description": "You fell asleep with four kilometres of fuel left for life, and woke up with five.\n\nPart 1 of 3 in ONE TANK: PLUS ONE. Part 2 is next on this channel. Subscribe so you do not miss it.\n\nDoes Rio keep the kilometre, or give it back? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "plusone",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/cb64223b44b74961.mp4",
+    "at": "2026-12-06T17:13:49Z"
    }
   },
   "fails": {},
