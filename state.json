@@ -1,15 +1,35 @@
 {
  "fails": {},
  "done": {
-  "one-tank-memory-market-p2": "17965698048080658"
+  "one-tank-memory-market-p3": "18122350661331254"
  },
  "last": {
-  "id": "one-tank-memory-market-p2",
-  "media_id": "17965698048080658",
-  "at": "2026-12-05T17:04:32Z"
+  "id": "one-tank-memory-market-p3",
+  "media_id": "18122350661331254",
+  "at": "2026-12-06T09:13:11Z"
  },
  "yt": {
-  "pending": {},
+  "pending": {
+   "one-tank-memory-market-p3": {
+    "yt": {
+     "title": "In this town, you can sell a memory. Rio wants his back | ONE TANK: MEMORY MARKET, Part 3",
+     "description": "You have 77 kilometres of fuel left for life, and the laugh you sold is the only thing that makes a stranger smile.\n\nThe final part of ONE TANK: MEMORY MARKET. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nTake your memory back, or let her keep smiling? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "memorymarket",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/aa9d82f2bb2c43cd.mp4",
+    "at": "2026-12-06T09:13:11Z"
+   }
+  },
   "fails": {},
   "sending": {},
   "done": {
