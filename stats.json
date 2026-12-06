@@ -1,19 +1,28 @@
 {
- "updated": "2026-12-06T08:57:52Z",
+ "updated": "2026-12-06T10:00:04Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 8,
-  "posts_count": 21,
+  "posts_count": 22,
   "views_available": false,
   "posts": [
+   {
+    "id": "18122350661331254",
+    "title": "Part 3/3 · ONE TANK: MEMORY MARKET",
+    "link": "https://www.instagram.com/reel/DgmgXmPTD7r/",
+    "at": "2026-12-06T09:14:03Z",
+    "likes": 1,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17965698048080658",
     "title": "Part 2/3 · ONE TANK: MEMORY MARKET",
     "link": "https://www.instagram.com/reel/Dgkxg92hTCL/",
     "at": "2026-12-05T17:05:41Z",
-    "likes": 15,
+    "likes": 19,
     "comments": 0,
     "views": null
    },
@@ -370,14 +379,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "one-tank-memory-market-p3",
-   "title": "Part 3/3 · ONE TANK: MEMORY MARKET",
-   "due": "2026-12-06T09:00:54Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [
   "YouTube numbers could not be read this hour."
@@ -1453,6 +1455,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 380
+  },
+  {
+   "t": "2026-12-06T10:00:04Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 385
   }
  ]
 }
