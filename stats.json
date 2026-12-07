@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-07T16:09:24Z",
+ "updated": "2026-12-07T17:12:38Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 8,
-  "posts_count": 25,
+  "posts_count": 26,
   "views_available": false,
   "posts": [
+   {
+    "id": "18150345742609661",
+    "title": "Part 1/3 · ONE TANK: FOG MILE",
+    "link": "https://www.instagram.com/reel/Dgp74MZSr7s/",
+    "at": "2026-12-07T17:12:30Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18191225485422277",
     "title": "Part 3/3 · ONE TANK: PLUS ONE",
@@ -417,6 +426,12 @@
    "id": "one-tank-fog-mile-p2",
    "title": "Part 2/3 · ONE TANK: FOG MILE",
    "due": "2026-12-07T21:11:17Z",
+   "youtube": true
+  },
+  {
+   "id": "one-tank-fog-mile-p3",
+   "title": "Part 3/3 · ONE TANK: FOG MILE",
+   "due": "2026-12-08T01:09:48Z",
    "youtube": true
   }
  ],
@@ -1708,6 +1723,13 @@
   },
   {
    "t": "2026-12-07T16:09:24Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 422
+  },
+  {
+   "t": "2026-12-07T17:12:38Z",
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1814,
