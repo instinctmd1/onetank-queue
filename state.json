@@ -1,5 +1,11 @@
 {
- "fails": {},
+ "fails": {
+  "one-tank-fog-mile-p1": {
+   "n": 0,
+   "at": "2026-12-07T17:11:16Z",
+   "error": "Meta said no (500) on 17841456454798510/media_publish: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
+  }
+ },
  "done": {},
  "last": {
   "id": "gauge-went-up-p3",
