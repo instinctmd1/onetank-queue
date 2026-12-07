@@ -1,10 +1,12 @@
 {
  "fails": {},
- "done": {},
+ "done": {
+  "gauge-went-up-p3": "18191225485422277"
+ },
  "last": {
-  "id": "gauge-went-up-p2",
-  "media_id": "18060244802581993",
-  "at": "2026-12-06T21:13:56Z"
+  "id": "gauge-went-up-p3",
+  "media_id": "18191225485422277",
+  "at": "2026-12-07T13:19:14Z"
  },
  "yt": {
   "pending": {
@@ -64,6 +66,25 @@
     },
     "file": "v/a754fb8542834a2a.mp4",
     "at": "2026-12-06T21:13:56Z"
+   },
+   "gauge-went-up-p3": {
+    "yt": {
+     "title": "In this world, fuel is life. Rio kept a stranger's | ONE TANK: PLUS ONE, Part 3",
+     "description": "You have one kilometre of fuel left for life, and the stopped stranger who gave you one just woke up for a single day.\n\nThe final part of ONE TANK: PLUS ONE. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nWho would you save your last kilometre for? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "plusone",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/401365c783ec4ad1.mp4",
+    "at": "2026-12-07T13:19:14Z"
    }
   },
   "fails": {},
