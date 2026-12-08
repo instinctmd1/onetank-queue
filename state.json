@@ -6,11 +6,13 @@
    "error": "Meta said no (500) on 17841456454798510/media_publish: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
   }
  },
- "done": {},
+ "done": {
+  "one-tank-fog-mile-p2": "18118636475139893"
+ },
  "last": {
-  "id": "gauge-went-up-p3",
-  "media_id": "18191225485422277",
-  "at": "2026-12-07T13:19:14Z"
+  "id": "one-tank-fog-mile-p2",
+  "media_id": "18118636475139893",
+  "at": "2026-12-08T01:51:53Z"
  },
  "yt": {
   "pending": {
@@ -89,6 +91,25 @@
     },
     "file": "v/401365c783ec4ad1.mp4",
     "at": "2026-12-07T13:19:14Z"
+   },
+   "one-tank-fog-mile-p2": {
+    "yt": {
+     "title": "In this world, fuel only goes down. Except in the fog | ONE TANK: FOG MILE, Part 2",
+     "description": "You have 48 kilometres of fuel for the rest of your life, and in the fog your gauge has not moved in 40 laps.\n\nPart 2 of 3 in ONE TANK: FOG MILE. Part 3 is next on this channel. Subscribe so you do not miss it.\nNew here? Start with Part 1 on this channel.\n\nDrive past Tam, or stay in the fog? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "fogmile",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/f7eb604e29eb4a38.mp4",
+    "at": "2026-12-08T01:51:53Z"
    }
   },
   "fails": {},
