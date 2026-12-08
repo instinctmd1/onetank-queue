@@ -7,12 +7,13 @@
   }
  },
  "done": {
-  "one-tank-fog-mile-p2": "18118636475139893"
+  "one-tank-fog-mile-p2": "18118636475139893",
+  "one-tank-fog-mile-p3": "18134378734837141"
  },
  "last": {
-  "id": "one-tank-fog-mile-p2",
-  "media_id": "18118636475139893",
-  "at": "2026-12-08T01:51:53Z"
+  "id": "one-tank-fog-mile-p3",
+  "media_id": "18134378734837141",
+  "at": "2026-12-08T12:43:15Z"
  },
  "yt": {
   "pending": {
@@ -110,6 +111,25 @@
     },
     "file": "v/f7eb604e29eb4a38.mp4",
     "at": "2026-12-08T01:51:53Z"
+   },
+   "one-tank-fog-mile-p3": {
+    "yt": {
+     "title": "In this world, when your fuel runs out, you stop | ONE TANK: FOG MILE, Part 3",
+     "description": "You have 48 kilometres of fuel left for life, and the fog will keep every one of them forever. An animated stick figure story about one tank and one hard choice.\n\nThe final part of ONE TANK: FOG MILE. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nStay safe forever, or drive out and burn again? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "fogmile",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/736a324427b7485a.mp4",
+    "at": "2026-12-08T12:43:15Z"
    }
   },
   "fails": {},
