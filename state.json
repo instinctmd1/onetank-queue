@@ -6,11 +6,13 @@
    "error": "Meta said no (500) on 17841456454798510/media_publish: {\"error\":{\"code\":1,\"message\":\"An unknown error occurred\",\"error_subcode\":99}}"
   }
  },
- "done": {},
+ "done": {
+  "the-downhill-p1": "17915121210308067"
+ },
  "last": {
-  "id": "one-tank-fog-mile-p3",
-  "media_id": "18134378734837141",
-  "at": "2026-12-08T12:43:15Z"
+  "id": "the-downhill-p1",
+  "media_id": "17915121210308067",
+  "at": "2026-12-09T23:23:21Z"
  },
  "yt": {
   "pending": {
@@ -127,6 +129,25 @@
     },
     "file": "v/736a324427b7485a.mp4",
     "at": "2026-12-08T12:43:15Z"
+   },
+   "the-downhill-p1": {
+    "yt": {
+     "title": "In this world, you get one tank of fuel for life | ONE TANK: THE DOWNHILL, Part 1",
+     "description": "You have six kilometres of fuel left for the rest of your life, and this town rolls everywhere for free. An animated stick figure story about a hill nobody climbs back up.\n\nPart 1 of 3 in ONE TANK: THE DOWNHILL. Part 2 is next on this channel. Subscribe so you do not miss it.\n\nWhat should Rio do, and why? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
+     "tags": [
+      "onetank",
+      "thedownhill",
+      "stickman",
+      "animatedstory",
+      "whatwouldyoudo"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/86ad486404e34049.mp4",
+    "at": "2026-12-09T23:23:21Z"
    }
   },
   "fails": {},
