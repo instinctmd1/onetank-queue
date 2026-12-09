@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-09T08:02:31Z",
+ "updated": "2026-12-09T23:25:29Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 8,
-  "posts_count": 28,
+  "posts_count": 29,
   "views_available": false,
   "posts": [
+   {
+    "id": "17915121210308067",
+    "title": "Part 1/3 · ONE TANK: THE DOWNHILL",
+    "link": "https://www.instagram.com/reel/DgvwJX4hGUu/",
+    "at": "2026-12-09T23:25:16Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18134378734837141",
     "title": "Part 3/3 · ONE TANK: FOG MILE",
@@ -433,14 +442,7 @@
    }
   ]
  },
- "queue": [
-  {
-   "id": "the-downhill-p1",
-   "title": "Part 1/3 · ONE TANK: THE DOWNHILL",
-   "due": "2026-12-09T09:07:43Z",
-   "youtube": true
-  }
- ],
+ "queue": [],
  "paused": null,
  "errors": [
   "YouTube numbers could not be read this hour."
@@ -1771,6 +1773,13 @@
   },
   {
    "t": "2026-12-09T08:02:31Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 428
+  },
+  {
+   "t": "2026-12-09T23:25:29Z",
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1814,
