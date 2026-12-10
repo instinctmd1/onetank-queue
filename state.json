@@ -154,7 +154,7 @@
    }
   },
   "paused": "2026-12-06 09:14 UTC: YouTube did not accept the login. Connect YouTube again on the Mac, then run: python -m engine.cloud youtube on. YouTube said no (400) at https://oauth2.googleapis.com/token: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "login_checked": "2026-12-09T23:25:26Z",
+  "login_checked": "2026-12-10T11:32:11Z",
   "gave_up": {
    "one-tank-memory-market-p3": {
     "at": "2026-12-09T23:25:26Z",
