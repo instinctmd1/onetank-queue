@@ -1,0 +1,65 @@
+# Posts the next due reel. Runs on GitHub's computers, whether or not the Mac is on.
+#
+# How it keeps time: GitHub's own timer ("schedule" below) turned out not to fire for this repo (29 Nov 2026: not one
+# timed run in four hours). So every run ends by lining up the next one: the job "again" waits 15 minutes (the
+# "timer" environment has a wait timer; waiting uses no computer) and then starts this workflow again. The schedule
+# stays as a second chance, and the Mac restarts the chain if it ever finds it broken.
+name: post
+on:
+  schedule:
+    - cron: "7,22,37,52 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    concurrency:
+      group: poster
+      cancel-in-progress: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: post the next due reel
+        run: python3 poster.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          # The YouTube login, in three parts. Empty until the Mac stores them ("python -m engine.cloud youtube on");
+          # while any is empty the job posts to Instagram exactly as before and never talks to YouTube.
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+      # About once an hour: followers, likes, views and what is waiting, written to stats.json on the "state" branch
+      # for the dashboard page. It only reads, and a problem here never fails the run or holds up a post.
+      - name: numbers for the dashboard
+        if: always()
+        continue-on-error: true
+        run: python3 stats.py
+        env:
+          IG_TOKEN: ${{ secrets.IG_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          YT_CLIENT_ID: ${{ secrets.YT_CLIENT_ID }}
+          YT_CLIENT_SECRET: ${{ secrets.YT_CLIENT_SECRET }}
+          YT_REFRESH_TOKEN: ${{ secrets.YT_REFRESH_TOKEN }}
+  again:
+    needs: post
+    if: always()
+    runs-on: ubuntu-latest
+    environment: timer
+    timeout-minutes: 5
+    steps:
+      - name: start the next run, unless one is already lined up
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          others=$(gh api "repos/$GITHUB_REPOSITORY/actions/workflows/post.yml/runs?per_page=30" --jq "[.workflow_runs[] | select(.status != \"completed\") | select(.id != $GITHUB_RUN_ID)] | length")
+          if [ "$others" = "0" ]; then
+            gh workflow run post.yml --repo "$GITHUB_REPOSITORY" --ref main
+            echo "next run started"
+          else
+            echo "another run is already lined up ($others); not starting a second chain"
+          fi
