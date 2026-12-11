@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-10T11:32:13Z",
+ "updated": "2026-12-11T04:45:15Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 8,
-  "posts_count": 29,
+  "posts_count": 30,
   "views_available": false,
   "posts": [
+   {
+    "id": "18138054898746307",
+    "title": "Part 2/3 · ONE TANK: THE DOWNHILL",
+    "link": "https://www.instagram.com/reel/Dgy5jELSsMs/",
+    "at": "2026-12-11T04:45:01Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17915121210308067",
     "title": "Part 1/3 · ONE TANK: THE DOWNHILL",
@@ -1787,6 +1796,13 @@
   },
   {
    "t": "2026-12-10T11:32:13Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 456
+  },
+  {
+   "t": "2026-12-11T04:45:15Z",
    "followers": 8,
    "subscribers": 4,
    "yt_views": 1814,
