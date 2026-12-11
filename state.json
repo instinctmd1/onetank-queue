@@ -16,25 +16,6 @@
  },
  "yt": {
   "pending": {
-   "one-tank-fog-mile-p3": {
-    "yt": {
-     "title": "In this world, when your fuel runs out, you stop | ONE TANK: FOG MILE, Part 3",
-     "description": "You have 48 kilometres of fuel left for life, and the fog will keep every one of them forever. An animated stick figure story about one tank and one hard choice.\n\nThe final part of ONE TANK: FOG MILE. Subscribe for the next story.\nNew here? Start with Part 1 on this channel.\n\nStay safe forever, or drive out and burn again? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #stickman #animatedstory",
-     "tags": [
-      "onetank",
-      "fogmile",
-      "stickman",
-      "animatedstory",
-      "whatwouldyoudo"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/736a324427b7485a.mp4",
-    "at": "2026-12-08T12:43:15Z"
-   },
    "the-downhill-p1": {
     "yt": {
      "title": "In this world, you get one tank of fuel for life | ONE TANK: THE DOWNHILL, Part 1",
@@ -135,7 +116,7 @@
    }
   },
   "paused": "2026-12-06 09:14 UTC: YouTube did not accept the login. Connect YouTube again on the Mac, then run: python -m engine.cloud youtube on. YouTube said no (400) at https://oauth2.googleapis.com/token: {\n  \"error\": \"invalid_grant\",\n  \"error_description\": \"Token has been expired or revoked.\"\n}",
-  "login_checked": "2026-12-11T04:45:13Z",
+  "login_checked": "2026-12-11T21:31:52Z",
   "gave_up": {
    "one-tank-memory-market-p3": {
     "at": "2026-12-09T23:25:26Z",
@@ -155,6 +136,10 @@
    },
    "one-tank-fog-mile-p2": {
     "at": "2026-12-11T04:45:13Z",
+    "error": "waited more than 3 days for YouTube; too old to copy now"
+   },
+   "one-tank-fog-mile-p3": {
+    "at": "2026-12-11T21:31:52Z",
     "error": "waited more than 3 days for YouTube; too old to copy now"
    }
   }
