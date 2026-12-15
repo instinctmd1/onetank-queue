@@ -1,0 +1,77 @@
+{
+ "ig_user_id": "17841456454798510",
+ "base_url": "https://instinctmd1.github.io/onetank-queue/",
+ "min_gap_min": 1200,
+ "max_24h": 13,
+ "items": [
+  {
+   "id": "mile-ep1-p1",
+   "story": "mile-ep1",
+   "file": "v/ac19c14334984b97.mp4",
+   "caption": "In this city, everyone gets one tank of fuel for life. I have 3 km left. I just beat 900,000.\nONE TANK · Episode 1 · Fuel is heavy\nWhat would you do: race the black car, follow it, or hide? Tell me why.\nEpisode 2 tomorrow. Follow so it finds you.\nFiction · an animated story made with AI.\n#onetank #themile #racingstory #animatedstory",
+   "due": "2026-12-15T04:08:16Z",
+   "thumb_offset_ms": 83720,
+   "cover": "v/ac19c14334984b97.jpg",
+   "yt": {
+    "title": "I have three kilometres of fuel left for life. I just | ONE TANK: EPISODE 1",
+    "description": "ONE TANK · Episode 1 · Fuel is heavy\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: race the black car, follow it, or hide? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #themile #racingstory",
+    "tags": [
+     "onetank",
+     "themile",
+     "racingstory",
+     "animatedstory"
+    ],
+    "category": "24",
+    "privacy": "public",
+    "made_for_kids": false,
+    "max_per_day": 6
+   }
+  },
+  {
+   "id": "mile-ep2-p1",
+   "story": "mile-ep2",
+   "file": "v/85d7e64a611a4886.mp4",
+   "caption": "In this city, a car at 0 km can never move again. One just overtook me.\nONE TANK · Episode 2 · The car at zero\nWhat would you do: drive to zero, turn back, or face the big one? Tell me why.\nEpisode 3 tomorrow. Follow so it finds you.\nFiction · an animated story made with AI.\n#onetank #themile #racingstory #animatedstory",
+   "due": "2026-12-16T04:01:40Z",
+   "thumb_offset_ms": 83980,
+   "cover": "v/85d7e64a611a4886.jpg",
+   "yt": {
+    "title": "A car with zero fuel just overtook me. In this city, a | ONE TANK: EPISODE 2",
+    "description": "ONE TANK · Episode 2 · The car at zero\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: drive to zero, turn back, or face the big one? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #themile #racingstory",
+    "tags": [
+     "onetank",
+     "themile",
+     "racingstory",
+     "animatedstory"
+    ],
+    "category": "24",
+    "privacy": "public",
+    "made_for_kids": false,
+    "max_per_day": 6
+   }
+  },
+  {
+   "id": "mile-ep3-p1",
+   "story": "mile-ep3",
+   "file": "v/ff2165ba75da41aa.mp4",
+   "caption": "In this city, a car at 0 km is dead forever. Mine just hit zero. I'm doing 200.\nONE TANK · Episode 3 · Zero\nWhat would you do: refuel and stop, never stop, or find another way? Tell me why.\nEpisode 4 soon. Follow so it finds you.\nFiction · an animated story made with AI.\n#onetank #themile #racingstory #animatedstory",
+   "due": "2026-12-17T04:11:20Z",
+   "thumb_offset_ms": 83619,
+   "cover": "v/ff2165ba75da41aa.jpg",
+   "yt": {
+    "title": "My fuel just hit zero. In this city that means my car | ONE TANK: EPISODE 3",
+    "description": "ONE TANK · Episode 3 · Zero\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: refuel and stop, never stop, or find another way? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #themile #racingstory",
+    "tags": [
+     "onetank",
+     "themile",
+     "racingstory",
+     "animatedstory"
+    ],
+    "category": "24",
+    "privacy": "public",
+    "made_for_kids": false,
+    "max_per_day": 6
+   }
+  }
+ ]
+}
