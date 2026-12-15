@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-15T04:02:47Z",
+ "updated": "2026-12-15T04:54:34Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 8,
-  "posts_count": 30,
+  "posts_count": 31,
   "views_available": false,
   "posts": [
+   {
+    "id": "17969074335211236",
+    "title": "In this city, everyone gets one tank of fuel for life. I have 3 km left. I just beat 900,0",
+    "link": "https://www.instagram.com/reel/Dg9KQ0lo-ju/",
+    "at": "2026-12-15T04:23:38Z",
+    "likes": 1,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "18138054898746307",
     "title": "Part 2/3 · ONE TANK: THE DOWNHILL",
@@ -452,12 +461,6 @@
   ]
  },
  "queue": [
-  {
-   "id": "mile-ep1-p1",
-   "title": "In this city, everyone gets one tank of fuel for life. I have 3 km left. I just beat 900,0",
-   "due": "2026-12-15T04:08:16Z",
-   "youtube": true
-  },
   {
    "id": "mile-ep2-p1",
    "title": "In this city, a car at 0 km can never move again. One just overtook me.",
@@ -1903,6 +1906,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 455
+  },
+  {
+   "t": "2026-12-15T04:54:34Z",
+   "followers": 8,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 456
   }
  ]
 }
