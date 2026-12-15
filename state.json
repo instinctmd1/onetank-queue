@@ -7,15 +7,34 @@
   }
  },
  "done": {
-  "the-downhill-p2": "18138054898746307"
+  "mile-ep1-p1": "17969074335211236"
  },
  "last": {
-  "id": "the-downhill-p2",
-  "media_id": "18138054898746307",
-  "at": "2026-12-11T04:43:23Z"
+  "id": "mile-ep1-p1",
+  "media_id": "17969074335211236",
+  "at": "2026-12-15T04:22:28Z"
  },
  "yt": {
-  "pending": {},
+  "pending": {
+   "mile-ep1-p1": {
+    "yt": {
+     "title": "I have three kilometres of fuel left for life. I just | ONE TANK: EPISODE 1",
+     "description": "ONE TANK \u00b7 Episode 1 \u00b7 Fuel is heavy\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: race the black car, follow it, or hide? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #themile #racingstory",
+     "tags": [
+      "onetank",
+      "themile",
+      "racingstory",
+      "animatedstory"
+     ],
+     "category": "24",
+     "privacy": "public",
+     "made_for_kids": false,
+     "max_per_day": 6
+    },
+    "file": "v/ac19c14334984b97.mp4",
+    "at": "2026-12-15T04:22:28Z"
+   }
+  },
   "fails": {},
   "sending": {},
   "done": {
