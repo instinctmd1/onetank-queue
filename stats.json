@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T19:48:33Z",
+ "updated": "2026-12-16T20:46:44Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -274,7 +274,7 @@
     "title": "Part 1/3 · ONE TANK: TOLL TOWN",
     "link": "https://www.instagram.com/reel/DgUGSlKhfmd/",
     "at": "2026-11-29T05:40:49Z",
-    "likes": 28,
+    "likes": 27,
     "comments": 0,
     "views": null
    },
@@ -2182,6 +2182,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 528
+  },
+  {
+   "t": "2026-12-16T20:46:44Z",
+   "followers": 7,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 527
   }
  ]
 }
