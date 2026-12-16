@@ -1,13 +1,22 @@
 {
- "updated": "2026-12-16T03:24:25Z",
+ "updated": "2026-12-16T04:27:10Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
   "followers": 6,
-  "posts_count": 31,
+  "posts_count": 32,
   "views_available": false,
   "posts": [
+   {
+    "id": "18445057300183282",
+    "title": "In this city, a car at 0 km can never move again. One just overtook me.",
+    "link": "https://www.instagram.com/reel/Dg_ttdghwaO/",
+    "at": "2026-12-16T04:11:36Z",
+    "likes": 0,
+    "comments": 0,
+    "views": null
+   },
    {
     "id": "17969074335211236",
     "title": "In this city, everyone gets one tank of fuel for life. I have 3 km left. I just beat 900,0",
@@ -461,12 +470,6 @@
   ]
  },
  "queue": [
-  {
-   "id": "mile-ep2-p1",
-   "title": "In this city, a car at 0 km can never move again. One just overtook me.",
-   "due": "2026-12-16T04:01:40Z",
-   "youtube": true
-  },
   {
    "id": "mile-ep3-p1",
    "title": "In this city, a car at 0 km is dead forever. Mine just hit zero. I'm doing 200.",
@@ -2063,6 +2066,13 @@
   },
   {
    "t": "2026-12-16T03:24:25Z",
+   "followers": 6,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 505
+  },
+  {
+   "t": "2026-12-16T04:27:10Z",
    "followers": 6,
    "subscribers": 4,
    "yt_views": 1814,
