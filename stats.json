@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-16T05:28:53Z",
+ "updated": "2026-12-16T06:30:27Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
-  "followers": 6,
+  "followers": 7,
   "posts_count": 32,
   "views_available": false,
   "posts": [
@@ -13,8 +13,8 @@
     "title": "In this city, a car at 0 km can never move again. One just overtook me.",
     "link": "https://www.instagram.com/reel/Dg_ttdghwaO/",
     "at": "2026-12-16T04:11:36Z",
-    "likes": 13,
-    "comments": 0,
+    "likes": 20,
+    "comments": 1,
     "views": null
    },
    {
@@ -2084,6 +2084,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 518
+  },
+  {
+   "t": "2026-12-16T06:30:27Z",
+   "followers": 7,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 525
   }
  ]
 }
