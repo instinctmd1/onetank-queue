@@ -17,26 +17,7 @@
   "at": "2026-12-17T04:25:01Z"
  },
  "yt": {
-  "pending": {
-   "mile-ep3-p1": {
-    "yt": {
-     "title": "My fuel just hit zero. In this city that means my car | ONE TANK: EPISODE 3",
-     "description": "ONE TANK \u00b7 Episode 3 \u00b7 Zero\n\nA complete episode. The next one is on this channel soon. Subscribe so it finds you.\n\nWhat would you do: refuel and stop, never stop, or find another way? Tell me why.\n\nFiction. An animated story made with AI. Not real events.\n\n#onetank #themile #racingstory",
-     "tags": [
-      "onetank",
-      "themile",
-      "racingstory",
-      "animatedstory"
-     ],
-     "category": "24",
-     "privacy": "public",
-     "made_for_kids": false,
-     "max_per_day": 6
-    },
-    "file": "v/ff2165ba75da41aa.mp4",
-    "at": "2026-12-17T04:25:01Z"
-   }
-  },
+  "pending": {},
   "fails": {},
   "sending": {},
   "done": {
@@ -138,6 +119,10 @@
    },
    "mile-ep2-p1": {
     "at": "2026-12-19T04:12:18Z",
+    "error": "waited more than 3 days for YouTube; too old to copy now"
+   },
+   "mile-ep3-p1": {
+    "at": "2026-12-20T04:36:29Z",
     "error": "waited more than 3 days for YouTube; too old to copy now"
    }
   }
