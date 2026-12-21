@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-21T01:47:15Z",
+ "updated": "2026-12-21T02:52:28Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
   "name": "ONE TANK · Stick Figure Story",
-  "followers": 7,
+  "followers": 6,
   "posts_count": 33,
   "views_available": false,
   "posts": [
@@ -2881,6 +2881,13 @@
   {
    "t": "2026-12-21T01:47:15Z",
    "followers": 7,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 552
+  },
+  {
+   "t": "2026-12-21T02:52:28Z",
+   "followers": 6,
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 552
