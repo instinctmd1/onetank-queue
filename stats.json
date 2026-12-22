@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22T20:24:11Z",
+ "updated": "2026-12-22T21:24:50Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -49,7 +49,7 @@
     "title": "Part 1/3 · ONE TANK: THE DOWNHILL",
     "link": "https://www.instagram.com/reel/DgvwJX4hGUu/",
     "at": "2026-12-09T23:25:16Z",
-    "likes": 28,
+    "likes": 27,
     "comments": 0,
     "views": null
    },
@@ -3171,6 +3171,13 @@
    "subscribers": 4,
    "yt_views": 1814,
    "ig_likes": 552
+  },
+  {
+   "t": "2026-12-22T21:24:50Z",
+   "followers": 6,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 551
   }
  ]
 }
