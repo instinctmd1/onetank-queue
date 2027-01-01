@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T07:51:09Z",
+ "updated": "2027-01-01T08:52:48Z",
  "channel": "onetank",
  "instagram": {
   "username": "onetank.story",
@@ -484,13 +484,6 @@
   "YouTube numbers could not be read this hour."
  ],
  "history": [
-  {
-   "t": "2026-12-04T10:35:21Z",
-   "followers": 8,
-   "subscribers": 3,
-   "yt_views": 523,
-   "ig_likes": 361
-  },
   {
    "t": "2026-12-04T11:36:34Z",
    "followers": 8,
@@ -3979,6 +3972,13 @@
   },
   {
    "t": "2027-01-01T07:51:09Z",
+   "followers": 6,
+   "subscribers": 4,
+   "yt_views": 1814,
+   "ig_likes": 551
+  },
+  {
+   "t": "2027-01-01T08:52:48Z",
    "followers": 6,
    "subscribers": 4,
    "yt_views": 1814,
